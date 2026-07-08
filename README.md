@@ -1,4 +1,7 @@
-# Enhanced Emerald
+<h1 align="center">
+  <img src="docs/img/rayquaza_icon.png" width="48" alt="Rayquaza" />
+  &nbsp;Enhanced Emerald&nbsp;
+</h1>
 
 This is a minimal, lore-friendly ROM hack of Pokémon Emerald that allows completing the Regional Dex and most of the National Dex without external tools or trades, plus a handful of fixes. Based on the decompilation at [pret/pokeemerald](https://github.com/pret/pokeemerald).
 
@@ -31,3 +34,9 @@ This is a minimal, lore-friendly ROM hack of Pokémon Emerald that allows comple
 # Installation
 
 To set up the repository, see [INSTALL.md](INSTALL.md).
+
+<h1 align="center">
+  <img src="docs/img/kyogre_icon.png" width="48" alt="Kyogre" />
+  &nbsp;
+  <img src="docs/img/groudon_icon.png" width="48" alt="Groudon" />
+</h1>
