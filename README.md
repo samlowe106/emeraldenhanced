@@ -1,4 +1,4 @@
-# Emerald Enhanced
+# Enhanced Emerald
 
 This is a minimal, lore-friendly ROM hack of Pokémon Emerald that allows completing the Regional Dex and most of the National Dex without external tools or trades, plus a handful of fixes. Based on the decompilation at [pret/pokeemerald](https://github.com/pret/pokeemerald).
 
