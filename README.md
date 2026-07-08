@@ -10,14 +10,16 @@ This is a minimal, lore-friendly ROM hack of Pokémon Emerald that allows comple
 ## Quality of Life Changes
 
 - [ ] All TMs are now reusable
-- [ ] The player can now run indoors
-- [ ] Pokemon seen at the Battle Frontier will be marked as seen in the Pokedex
+- [ ] The game will now prompt you if you'd like to use another Repel when one runs out
+- [ ] HMs are considered "learned" after both the HM and the associated badge are considered obtained; Flash will automatically activate when entering a room where it could be used
+- [ ] Feebas has a 100% encounter rate in the water under the bridge by the Weather Institute during the daytime and in the water close to the stone northwest of Pokémon Ranger Catherine, near the route entrance, during the nighttime
 - [ ] The Ruby/Sapphire/Emerald intro video will be random every time with equal probability
 
 ## Post-Game Changes
 
-- The roaming Eon Pokemon's IVs will no longer all be zero
-- The Eon Ticket can be obtained from Mom after entering the Hall of Fame a second time
+- [ ] Pokemon seen at the Battle Frontier will be marked as seen in the Pokedex
+- [ ] The Battle Pike is less stupid (TBD)
+- [ ] The Eon Ticket can be obtained from Mom after catching the Eon Pokemon you saw on TV
 - [ ] The Old Sea Map can now be obtained from Captain Stern after entering the Hall of Fame
 - [ ] Professor Birch lets you choose a Johto starter that you haven't already chosen when you:
   - [ ] Unlock the National Dex
